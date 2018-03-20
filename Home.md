@@ -1,5 +1,5 @@
 ### **Python Design Patterns**
-Covers implementation of design patterns in python. Download code as per your requirement of design pattern. More implementations and examples will be added in future.
+Collection of design patterns in Python. Software design pattern is a general, reusable solution to a commonly occurring problem within a given context in software design.
 
 1. Singleton Pattern
 2. Lazy instantiation in Singleton Pattern
